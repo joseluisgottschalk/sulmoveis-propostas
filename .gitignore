@@ -1,0 +1,9 @@
+# fotos originais baixadas do Instagram: o site usa só as tratadas em img/
+originais/
+# links assinados do CDN do Instagram (expiram, só serviram para baixar)
+instagram/
+
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
