@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sul Móveis e Decorações · ERS-235, Nova Petrópolis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121a14;--bg2:#1a241d;--card:#202c23;--ink:#f1ece2;--muted:#a9b3a8;--or:#f08a24;--or2:#ffb45e;--line:rgba(241,236,226,.12)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+.D{font-family:"Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;line-height:.92;margin:0}
+.k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--or2);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;background:var(--or);color:#1b0f02;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%)}
+.btn--g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);clip-path:none}
+
+/* logo */
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1;position:relative;padding-top:10px}
+.logo svg{position:absolute;top:0;left:22%;width:44%;height:12px;stroke:var(--or);stroke-width:2.6;fill:none}
+.logo b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:25px}
+.logo small{font-family:Fraunces,Georgia,serif;font-size:12px;margin-top:3px;display:flex;align-items:center;gap:6px;color:var(--muted)}
+.logo small::before,.logo small::after{content:"";width:14px;height:1px;background:currentColor}
+
+/* topo */
+header.top{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s}
+header.top.s{background:rgba(18,26,20,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.top nav{display:flex;gap:30px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.top nav a{text-decoration:none;opacity:.8}
+.top nav a:hover{opacity:1;color:var(--or2)}
+.aberto{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;background:rgba(0,0,0,.35);padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+.aberto i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:kb 22s ease-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,20,.55) 0,rgba(18,26,20,.1) 30%,rgba(18,26,20,.25) 55%,rgba(18,26,20,.97) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:70px}
+.hero h1{font-size:clamp(64px,11vw,170px);font-weight:900}
+.hero h1 span{color:var(--or)}
+.hero-row{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.hero p{max-width:50ch;font-size:18px;color:#dcd6cb;margin:0}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+
+/* faixa */
+.faixa{background:var(--or);color:#1b0f02;overflow:hidden;white-space:nowrap}
+.faixa div{display:inline-flex;gap:40px;padding:14px 0;animation:corre 30s linear infinite}
+.faixa span{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.04em}
+.faixa span::after{content:"✦";margin-left:40px}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sh h2{font-size:clamp(46px,6vw,92px);font-weight:900;margin-top:12px}
+.sh p{max-width:42ch;color:var(--muted);margin:0}
+
+/* peças únicas: formato story */
+.unicas{display:grid;grid-template-columns:1.1fr 2fr;gap:50px;align-items:center}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.story{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;cursor:zoom-in;border:1px solid var(--line)}
+.story img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.story:hover img{transform:scale(1.05)}
+.story::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 25%,transparent 60%,rgba(0,0,0,.8))}
+.story .top3{position:absolute;top:12px;left:12px;right:12px;z-index:1;display:flex;gap:4px}
+.story .top3 i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.4)}
+.story .top3 i:first-child{background:#fff}
+.story .tx{position:absolute;left:16px;right:16px;bottom:16px;z-index:1}
+.story .tx b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:28px;text-transform:uppercase;line-height:1}
+.story .tx span{font-size:12px;color:var(--or2);font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+
+/* trilhos */
+.bg2{background:var(--bg2)}
+.trilho-h{display:flex;justify-content:space-between;align-items:center;margin:0 0 18px;gap:20px}
+.trilho-h h3{font-size:clamp(30px,3vw,44px);font-weight:800}
+.trilho-h .nav button{width:46px;height:46px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.trilho-h .nav button:hover{background:var(--or);color:#1b0f02;border-color:var(--or)}
+.trilho{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,30%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:var(--or) transparent;margin-bottom:70px}
+.peca{scroll-snap-align:start;background:var(--card);cursor:zoom-in}
+.peca .ph{aspect-ratio:4/3;overflow:hidden}
+.peca img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.peca:hover img{transform:scale(1.06)}
+.peca .t{padding:18px 20px 22px;border-top:3px solid var(--or)}
+.peca h4{margin:0;font-size:19px}
+.peca .n{font-size:12px;color:var(--or2);font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.peca p{margin:6px 0 0;color:var(--muted);font-size:14.5px}
+
+/* madeiras */
+.mad{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.mad article{padding:34px 30px 34px 0;border-right:1px solid var(--line)}
+.mad article+article{padding-left:30px}
+.mad article:last-child{border-right:0}
+.mad .num{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:80px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--or)}
+.mad h3{font-size:44px;font-weight:800;margin:10px 0 4px}
+.mad .uso{color:var(--or2);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.mad p{color:var(--muted)}
+.mad .sw{height:10px;margin-top:20px;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 3px,transparent 3px 11px)}
+
+/* clientes */
+.clientes{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.clientes figure{margin:0;position:relative;overflow:hidden;cursor:zoom-in}
+.clientes figure:first-child{grid-row:span 2}
+.clientes img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.clientes figure:hover img{transform:scale(1.05)}
+.clientes figcaption{position:absolute;left:0;bottom:0;background:var(--or);color:#1b0f02;font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px}
+
+/* visita */
+.visita{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--card)}
+.visita .t{padding:70px 60px}
+.visita h2{font-size:clamp(48px,5.4vw,84px);font-weight:900}
+.visita dl{margin:30px 0;display:grid;gap:18px}
+.visita dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--or2);font-weight:600}
+.visita dd{margin:3px 0 0;font-size:18px}
+.visita iframe{width:100%;height:100%;min-height:520px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6) brightness(.95)}
+footer{padding:40px 0;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+
+.lb{position:fixed;inset:0;z-index:70;background:rgba(8,12,9,.95);display:none;align-items:center;justify-content:center;padding:24px;gap:30px}
+.lb.on{display:flex}
+.lb img{max-width:min(900px,100%);max-height:88vh}
+.lb .info{max-width:340px}
+.lb .info h3{font-size:46px;font-weight:900;margin:8px 0 12px}
+.lb .info p{color:var(--muted)}
+.lb .x{position:absolute;top:18px;right:24px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
+
+@media (max-width:1000px){
+  .top nav{display:none}.unicas,.visita{grid-template-columns:1fr}.mad{grid-template-columns:1fr}.mad article{border-right:0;border-bottom:1px solid var(--line);padding:30px 0!important}
+  .trilho{grid-auto-columns:78%}.clientes{grid-template-columns:1fr 1fr;grid-template-rows:auto}.clientes figure{aspect-ratio:1}.clientes figure:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:4/3}
+  .visita .t{padding:50px 24px}.lb{flex-direction:column}.aberto span{display:none}
+  .stories{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory}.story{scroll-snap-align:start}
+  .hero::after{background:linear-gradient(180deg,rgba(18,26,20,.55) 0,rgba(18,26,20,.15) 25%,rgba(18,26,20,.75) 50%,rgba(18,26,20,.98) 100%)}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#"><svg viewBox="0 0 100 14"><path d="M2 13 L50 2 L98 13"/></svg><b>Sul Móveis</b><small>e Decorações</small></a>
+    <nav><a href="#unicas">Peças únicas</a><a href="#linhas">Linhas</a><a href="#madeiras">Madeiras</a><a href="#visita">Visite</a></nav>
+    <span class="aberto"><i></i><span>Aberto todos os dias · 9h às 17h30</span></span>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <img src="../img/loja-ers235.jpg" alt="Pátio da Sul Móveis na ERS-235 com balanços e conjuntos de madeira">
+  <div class="wrap">
+    <span class="k">ERS-235 · km 23 · Nova Petrópolis</span>
+    <h1 class="D">Feito de<br><span>madeira</span> maciça.</h1>
+    <div class="hero-row">
+      <p>Desde 1986 fazendo balanços, conjuntos, poltronas e móveis sob medida. Pare na estrada e venha conhecer — ou chame no WhatsApp: entregamos em todo o Brasil.</p>
+      <div class="acts"><a class="btn" id="zapHero" target="_blank" rel="noopener">Orçamento no WhatsApp</a><a class="btn btn--g" href="#visita">Como chegar</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
+
+<section id="unicas">
+  <div class="wrap unicas">
+    <div>
+      <span class="k">Exclusivas</span>
+      <h2 class="D" style="font-size:clamp(52px,6vw,96px);font-weight:900;margin:12px 0 20px">Peças<br>únicas</h2>
+      <p style="color:var(--muted);font-size:17px;max-width:38ch">Balanços e conjuntos rústicos feitos uma vez só, a partir de toras com desenho próprio. Quando sai, não volta — por isso aparecem primeiro nos nossos stories.</p>
+      <a class="btn btn--g" id="igU" target="_blank" rel="noopener" style="margin-top:14px">Acompanhar no Instagram</a>
+    </div>
+    <div class="stories" id="stories"></div>
+  </div>
+</section>
+
+<section id="linhas" class="bg2">
+  <div class="wrap">
+    <div class="sh"><div><span class="k">Nossas linhas</span><h2 class="D">Do jardim<br>à sala</h2></div><p>Arraste para o lado para ver as peças de cada linha. Clique para ampliar.</p></div>
+    <div id="trilhos"></div>
+  </div>
+</section>
+
+<section id="madeiras">
+  <div class="wrap">
+    <div class="sh"><div><span class="k">Matéria-prima</span><h2 class="D">Três madeiras,<br>um ofício</h2></div><p>Cada espécie tem seu lugar. A gente indica a certa para o sol do jardim ou para o aconchego da sala.</p></div>
+    <div class="mad" id="mad"></div>
+  </div>
+</section>
+
+<section class="bg2">
+  <div class="wrap">
+    <div class="sh"><div><span class="k">Já está na casa deles</span><h2 class="D">Entregues<br>pela serra</h2></div><p id="cid"></p></div>
+    <div class="clientes" id="clientes"></div>
+  </div>
+</section>
+
+<section id="visita" style="padding-bottom:0">
+  <div class="visita">
+    <div class="t">
+      <span class="k">Visite a loja</span>
+      <h2 class="D">Pare na<br>estrada.</h2>
+      <dl><div><dt>Endereço</dt><dd id="end"></dd></div><div><dt>Horário</dt><dd id="hor"></dd></div><div><dt>WhatsApp</dt><dd id="tel"></dd></div></dl>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" id="rota" target="_blank" rel="noopener">Traçar rota</a><a class="btn btn--g" id="zap" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <iframe id="mapa" loading="lazy" title="Mapa da loja" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<footer><div class="wrap"><a class="logo" href="#"><svg viewBox="0 0 100 14"><path d="M2 13 L50 2 L98 13"/></svg><b>Sul Móveis</b><small>e Decorações</small></a><span>Sul Móveis e Decorações · desde 1986 · <a id="ig" target="_blank" rel="noopener">@sulmoveismadrumm</a></span></div></footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">×</button><img id="lbImg" alt=""><div class="info"><span class="k" id="lbN"></span><h3 class="D" id="lbT"></h3><p id="lbD"></p><a class="btn" id="lbZ" target="_blank" rel="noopener">Pedir orçamento</a></div></div>
+
+<script src="../dados.js"></script>
+<script>
+const S=SUL,$=id=>document.getElementById(id);
+addEventListener('scroll',()=>$('top').classList.toggle('s',scrollY>60),{passive:true});
+$('zapHero').href=$('zap').href=S.zap();$('rota').href=S.rota;$('mapa').src=S.mapa;$('ig').href=$('igU').href=S.instagram;
+$('end').innerHTML=S.endereco+'<br>'+S.cidade;$('hor').textContent=S.horario;$('tel').textContent=S.whatsappTexto;
+const fx=['Desde 1986','Madeira maciça','Área externa','Interno & sob medida','Peças únicas','Gamelas e tábuas','Facas artesanais','Entrega em todo o Brasil'];
+$('faixa').innerHTML=fx.concat(fx).map(t=>`<span>${t}</span>`).join('');
+const P=S.produtos.map((p,i)=>Object.assign({i},p));
+$('stories').innerHTML=P.filter(p=>p.linha==='unicas').map(p=>`<div class="story" data-i="${p.i}"><div class="top3"><i></i><i></i><i></i></div><img src="../img/${p.f}.jpg" alt="${p.nome}" loading="lazy"><div class="tx"><span>${p.nota}</span><b>${p.nome}</b></div></div>`).join('');
+$('trilhos').innerHTML=S.linhas.filter(l=>l.id!=='unicas'&&P.some(p=>p.linha===l.id)).map(l=>`<div class="trilho-h"><div><h3 class="D">${l.nome}</h3><span style="color:var(--muted);font-size:15px">${l.desc}</span></div><div class="nav"><button data-d="-1" aria-label="Anterior">←</button> <button data-d="1" aria-label="Próximo">→</button></div></div><div class="trilho">${P.filter(p=>p.linha===l.id).map(p=>`<article class="peca" data-i="${p.i}"><div class="ph"><img src="../img/m/${p.f}.jpg" alt="${p.nome}" loading="lazy" style="object-position:${p.pos||'50% 50%'}"></div><div class="t"><span class="n">${p.nota}</span><h4>${p.nome}</h4><p>${p.desc}</p></div></article>`).join('')}</div>`).join('');
+document.querySelectorAll('.trilho-h .nav button').forEach(b=>b.onclick=()=>{const t=b.closest('.trilho-h').nextElementSibling;t.scrollBy({left:+b.dataset.d*t.clientWidth*.8,behavior:'smooth'});});
+$('mad').innerHTML=S.madeiras.map((m,i)=>`<article><div class="num">0${i+1}</div><h3 class="D">${m.nome}</h3><span class="uso">${m.uso}</span><p>${m.texto}</p><div class="sw" style="background-color:${m.cor}"></div></article>`).join('');
+$('cid').textContent='Já entregamos em '+S.cidades.slice(0,3).join(', ')+' — e despachamos para '+S.cidades[3]+'.';
+const cli=[['canela-poltronas-fogo','Canela','50% 55%'],['gramado-banco-leque','Gramado','50% 70%'],['balanco-pergolado','Nova Petrópolis','50% 45%'],['canela-banco-jardim','Canela','50% 75%'],['estante-rack-sob-medida','Nova Petrópolis','50% 45%']];
+$('clientes').innerHTML=cli.map(([f,c,pos])=>`<figure data-f="${f}"><img src="../img/${f}.jpg" alt="Peça entregue em ${c}" loading="lazy" style="object-position:${pos}"><figcaption>${c}</figcaption></figure>`).join('');
+const lb=$('lb');
+function abrir(p){$('lbImg').src=`../img/${p.f}.jpg`;$('lbN').textContent=p.nota;$('lbT').textContent=p.nome;$('lbD').textContent=p.desc;$('lbZ').href=S.zapPeca(p);lb.classList.add('on');}
+document.body.addEventListener('click',e=>{const c=e.target.closest('[data-i]');if(c){abrir(P[+c.dataset.i]);return;}
+  const f=e.target.closest('figure[data-f]');if(f){const p=P.find(p=>p.f===f.dataset.f||(p.extra||[]).includes(f.dataset.f));abrir(Object.assign({},p,{f:f.dataset.f}));}});
+lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('x'))lb.classList.remove('on');};
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});
+</script>
+</body>
+</html>
